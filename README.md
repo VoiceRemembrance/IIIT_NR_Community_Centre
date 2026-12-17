@@ -1,6 +1,6 @@
-# Campus Community Centre
+# IIIT NR Community Centre
 
-Campus Community Centre is a mobile application developed to bring students and campus activities together on one platform. It provides facilities to explore clubs, participate in events, access academic resources, read announcements and interact with other students.
+IIIT NR Community Centre is a mobile application developed to bring students and campus activities together on one platform. It provides facilities to explore clubs, participate in events, access academic resources, read announcements and interact with other students.
 
 The application has a separate backend and database to manage accounts and store information. It is designed for students and administrators.
 
