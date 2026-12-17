@@ -1,0 +1,27 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ],
+  "exclude": [
+    "backend/**",
+    "components/components/**",
+    "database/**",
+    "src/auth.ts",
+    "src/config.ts",
+    "src/middleware.ts",
+    "src/prisma.ts",
+    "src/server.ts"
+  ]
+}
