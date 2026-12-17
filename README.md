@@ -1,5 +1,6 @@
 # Campus Community Centre
 
+<<<<<<< HEAD
 ## 1. Project Overview
 
 The repository identifies the app as **Campus Community Centre** (`app.json`) and the npm package as `campus-community-centre-app` (`package.json`). It contains an Expo/React Native client, a separate Express API in `backend/`, and PostgreSQL/Prisma schema files in both `backend/prisma/` and `database/prisma/`.
@@ -313,3 +314,22 @@ Campus Community Centre is an Expo/React Native app paired with a TypeScript Exp
 | Environment variable names | `.env.example`, `backend/src/config.ts` |
 | Known admin placeholder | `app/(admin)/dashboard.tsx` |
 
+=======
+Expo/React Native application with an Express + TypeScript API in `backend/`, Prisma 6, and PostgreSQL on Neon. Render hosts the API; EAS builds Android releases.
+
+## Problem
+
+## Solution & Features
+
+## Tech Stack
+
+## Frontend
+
+## Backend 
+
+## Database
+
+## Integration
+
+## APK Installation
+>>>>>>> origin/main
