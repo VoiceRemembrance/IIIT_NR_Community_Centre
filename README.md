@@ -189,9 +189,6 @@ Protected API routes ensure that users must be authenticated before accessing re
 
 The application also uses validation, security headers, CORS configuration and request rate limiting.
 
-### Important Limitation
-
-Although several student-facing backend APIs are implemented, the complete administrator management system is not present in the provided source code.
 
 ---
 
